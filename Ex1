@@ -1,0 +1,17 @@
+Console.WriteLine("Churrasco");
+Console.Write("Adultos(que consomem bebidas alcoólicas): ");
+decimal ab = Convert.ToDecimal(Console.ReadLine()!);
+Console.Write("Adultos(que não consomem bebidas alcoólicas): ");
+decimal an = Convert.ToDecimal(Console.ReadLine()!);
+Console.Write("Crianças: ");
+decimal cr = Convert.ToDecimal(Console.ReadLine()!);
+decimal ca = Math.Round(((ab + an) * 400 + (cr * 200)) / 1000,2);
+Console.WriteLine($"Carne.............: {ca}kg");
+decimal ac = Math.Round(((ab + an) * 200 + (cr * 200)) / 1000, 2);
+Console.WriteLine($"Acompanhamentos...: {ac}kg");
+decimal ce = Math.Round((ab * 2000) / 1000, 2);
+Console.WriteLine($"Cerveja...........: {ce}l");
+decimal re = Math.Round(((an * 500) + (cr * 500)) / 1000, 2);
+Console.WriteLine($"Refrigerante......: {re}l");
+decimal ag = Math.Round(((ab + an) * 400 + (cr * 400)) / 1000, 2);
+Console.WriteLine($"Água..............: {ag}l");
